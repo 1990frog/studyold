@@ -33,7 +33,7 @@
     <dependency>
       <groupId>org.apache.kafka</groupId>
       <artifactId>kafka-clients</artifactId>
-      <version>3.9.0</version>
+      <version>3.9.1</version>
     </dependency>
 
     <!-- Logback日志框架，用于记录应用程序的日志 -->
