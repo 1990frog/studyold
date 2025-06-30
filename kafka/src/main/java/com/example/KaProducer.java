@@ -10,6 +10,9 @@ import org.apache.kafka.clients.producer.ProducerRecord;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.ser.std.StringSerializer;
 
+import lombok.extern.slf4j.Slf4j;
+
+@Slf4j
 public class KaProducer {
 
     public static void main(String[] args) { 
@@ -73,7 +76,7 @@ public class KaProducer {
 
             // 发送消息
             // 发送ProducerRecord对象，并同步获取发送结果
-            producer.send(producerRecord).get();
+            // producer.send(producerRecord).get();
 
         }
 
